@@ -1,1 +1,1 @@
-https://github.com/AliBlbas/Globall-Cloud.wiki.git
+https://globall-cloud.pages.dev
